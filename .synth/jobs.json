@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-windpump-water-tank-tower",
+      "kind": "compile",
+      "source": "source/windpump-water-tank-tower.vibe",
+      "out": "dist/windpump-water-tank-tower.hmc"
+    }
+  ]
+}

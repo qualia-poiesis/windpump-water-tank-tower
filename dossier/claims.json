@@ -1,0 +1,35 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "catalogue_version": "2026-10-25",
+  "work_packet": "POIESIS-WP-WAT-01",
+  "subject_id": "urn:qualia:design:windpump-water-tank-tower:rev1",
+  "did": "did:q42:design:windpump_water_tank_tower",
+  "title": "Galvanized Lattice Windpump Tower & Multi-Stage Water Purification Skid",
+  "provenance": "Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs and the 'Decentralized Water Purification' skid in the Community Grounds illustration.",
+  "reported_status": "incomplete",
+  "targets": {
+    "film": {
+      "status": "incomplete",
+      "evidence": "dist/windpump-water-tank-tower-pbr.10d"
+    },
+    "open_world_game": {
+      "status": "incomplete",
+      "evidence": "dist/windpump-water-tank-tower.10d"
+    },
+    "cartoon": {
+      "status": "incomplete",
+      "evidence": "dist/windpump-water-tank-tower.10d"
+    }
+  },
+  "animation_clips_authored": [
+    "wind_wheel_rotor_continuous_spin",
+    "turntable_yaw_and_tail_vane_furling",
+    "pump_rod_reciprocating_vertical_stroke",
+    "purification_vessel_and_trough_flow"
+  ],
+  "technical_verification": "dist/verify-outputs.json",
+  "human_review": "not_performed",
+  "open_obligations": [
+    "CAT-001..CAT-193 full 193-row catalogue deliverable enumeration and human visual acceptance review remain open."
+  ]
+}
